@@ -1,4 +1,6 @@
 # Backend
+![](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/Documentation/dev/AMOS_FLOW.jpg)
+
 ## Core.py
 This is the main class of this application. 
 **Core.py** handles logging, DB-Connection and overall scraping for the 25 given Vendors. It does so by using the following Methods …
@@ -32,3 +34,6 @@ This firmware's Metadata List of dictionaries is then temporarily saved in the D
 
 Triggers download of new firmwares into downloads/
 Since some firmware files are several hundred megabytes, we recommend to have sufficient storage.
+
+# Frontend
+CLI
