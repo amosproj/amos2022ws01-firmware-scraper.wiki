@@ -29,6 +29,10 @@ This firmware's Metadata List of dictionaries is then temporarily saved in the D
 * returns firmware metadata that is unknown to the DB
 * thus this unknown firmware gets downloaded
 
+
+![Database Table for firmware](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/Documentation/dev/Firmware_Storage.png)
+
+
 ## Download new firmware
 > Core.download_firmware()
 
