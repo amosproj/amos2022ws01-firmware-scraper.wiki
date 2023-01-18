@@ -6,6 +6,16 @@ Welcome to the amos2022ws01-firmware-scraper wiki!
 
 Vendorname | Status | Link to GitHub Issue
 -----|--------|-----
-ABB | Completed | example_link (http://example.com/) 
-Rockwell | In Progress | another_link (http://www.example2.com/) 
-Other Vendor | Not Started | third_link (http://www.example3.com/)
+ABBScraper | Completed | example_link (http://example.com/) 
+AVMScraper | Completed | example_link (http://example.com/) 
+EngeniusScraper | Completed | example_link (http://example.com/) 
+FoscamScraper | Completed | example_link (http://example.com/) 
+GigasetScraper | Completed | example_link (http://example.com/) 
+RockwellScraper | Completed | example_link (http://example.com/) 
+SchneiderElectricScraper | Completed | example_link (http://example.com/) 
+SwisscomScraper | Completed | example_link (http://example.com/) 
+SynologyScraper | Completed | example_link (http://example.com/) 
+TPLinkScraper | Completed | example_link (http://example.com/) 
+TrendnetScraper | Completed | example_link (http://example.com/) 
+ZyxelScraper | Completed | example_link (http://example.com/) 
+Ubiquti | On Hold | example_link (http://example.com/) 
