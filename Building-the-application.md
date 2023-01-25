@@ -24,13 +24,14 @@ export MYSQL_USER=<your username>
 export MYSQL_PASSWORD=<your password>
 
 cd src
-python3 core.py
+python3 -m src.core
 ```
 
-## Future Option: Docker
-
-From next week on we dockerize the 
-
-```docker run AMOS-firmwarescraper```
-
+## Option: Docker 
+```shell
+git clone https://github.com/amosproj/amos2022ws01-firmware-scraper
+#or download and unpack .zip mos2022ws01-firmware-scraper-main
+cd amos2022ws01-firmware-scraper
+docker-compose up --build
+```
 **Requirements**: docker should be installed on your machine.
