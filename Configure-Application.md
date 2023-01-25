@@ -1,0 +1,1 @@
+# How to set schedules, max_products, what do the column mean etc
