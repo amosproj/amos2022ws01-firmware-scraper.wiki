@@ -8,7 +8,7 @@ Vendorname | Status | Link to GitHub Issue
 -----|--------|-----
 SchneiderElectricScraper | Completed | example_link (http://example.com/) 
 ABBScraper | Completed | example_link (http://example.com/) 
-HoneywellScraper | On Hold | example_link (http://example.com/) 
+HoneywellScraper | On Hold | example_link (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) 
 RockwellScraper | Completed | example_link (http://example.com/)
 CiscoScraper | On Hold | example_link (http://example.com/)
 LinksysScraper | Completed | example_link (http://example.com/)
