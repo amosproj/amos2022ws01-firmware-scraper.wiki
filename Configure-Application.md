@@ -1,4 +1,4 @@
-# How to set schedules, max_products, what do the column mean etc
+# Application configuration in config.json
 
 In the src/ folder you will find our configuration file: config.json
 
