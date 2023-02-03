@@ -26,5 +26,5 @@ AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware
 TPLinkScraper | Completed | 
 SwisscomScraper | Completed | 
 dd-wrtScraper | Completed | 
-UbiqutiScraoer | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) 
+UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) 
 FoscamScraper | Completed | 
