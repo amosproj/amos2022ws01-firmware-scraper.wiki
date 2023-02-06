@@ -1,6 +1,8 @@
 Welcome to the amos2022ws01-firmware-scraper wiki!
 
-![Logo of the project](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/Deliverables/sprint-01/team-logo-white.png?raw=true)
+![Logo of the project](
+![](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/logos/team-logo-black-1000.png)
+?raw=true)
 
 
 
