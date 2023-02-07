@@ -12,12 +12,12 @@ In the `src` folder you will find the configuration file `config.json`. This fil
 
 ```
 "database": {
-  "user": "user",
-  "password": "password"
+  "user": "user", # (string)
+  "password": "password" # (string)
 },
-"download_dir": "./downloads"
-"max_products": 5
-"log_level": "DEBUG"
+"download_dir": "./downloads" # (string)
+"max_products": 5 # (int)
+"log_level": "DEBUG" # (string)
 ```
 
 Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file.
@@ -40,14 +40,17 @@ These are the parameters of a single vendor:
   {
       "name": "ABB", # name of vendor
       "class_name": "ABBScraper", # name of scraper class
-      "active": true, # scrape or not scrape
-      "interval": "0", #  days as int
-      "last_update": "2023-02-01", # last run as yyyy-mm-dd
-      "next_update": "2023-02-01", # next run as yyyy-mm-dd
-      "max_products": null # limit products to scrape as int
+      "active": true, # (boolean)
+      "interval": "0", # in days (int)
+      "last_update": "2023-02-01", # last run (string: yyyy-mm-dd)
+      "next_update": "2023-02-01", # next run (string: yyyy-mm-dd)
+      "max_products": 10 # use null to inherit default (int)
   }, 
   #...
 ```
+As a user, the parameters `active`, `interval` and `max_products` are of special interest. `active` provides a switch for deactivating vendors without removing their parameters from `config.json`. `interval` defines when a vendor 
+
+
 # Run the application
 
 You can run the Application on Docker with 
