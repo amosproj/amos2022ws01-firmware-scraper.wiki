@@ -2,7 +2,7 @@
 Welcome to the user's documentation of AMOS firmware scraper. This page is meant to teach you how to use Scraper.
 
 # Building the Application
-Please follow our [Building Guide](https://github.com/amosproj/amos2022ws01-firmware-scraper/wiki/Building-the-application)
+Please follow our [Building Guide](https://github.com/amosproj/amos2022ws01-firmware-scraper/wiki/Build-Application)
 
 # Configure the Application
 Please follow our [Configuration Guide](https://github.com/amosproj/amos2022ws01-firmware-scraper/wiki/Configure-Application)
