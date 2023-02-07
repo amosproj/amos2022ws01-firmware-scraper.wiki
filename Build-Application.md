@@ -14,7 +14,7 @@ cd amos2022ws01-firmware-scraper
 sudo systemctl start mysql.service
 
 ```
-Add your username and password to the src/config.json:
+Add your username and password to the `src/config.json`:
 ```
 {
   "database": {
@@ -22,6 +22,8 @@ Add your username and password to the src/config.json:
     "password": PASSWORD
   },
 ```
+Alternatively, use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`.
+
 
 The install.sh for Ubuntu checks if there is a python, mysql installation on your computer and install is if necessary.
 Start the scraper via:
