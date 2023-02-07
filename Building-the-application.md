@@ -1,6 +1,6 @@
-This page presents two ways to build the application.
+This page presents two easy ways to build the application.
 
-## Current Installation process: git clone
+## Installation process (1) git clone
 
 The preferred way to run the application is to use Docker Compose. This option lets you quickly and seamlessly start the application using a single command.
 
@@ -31,7 +31,7 @@ Start the scraper via:
 python -m src.core
 ```
 
-## Option: Docker 
+## Alternative Installation Process (2) Docker 
 ```shell
 git clone https://github.com/amosproj/amos2022ws01-firmware-scraper
 #or download and unpack .zip mos2022ws01-firmware-scraper-main
