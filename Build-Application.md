@@ -9,13 +9,8 @@ cd amos2022ws01-firmware-scraper
 ./install.sh
 
 # Make sure MySQL server is running
-# On macOS
-sudo launchctl load -F /Library/LaunchDaemons/com.oracle.oss.mysql.mysqld.plist
-# On Linux
-/etc/init.d/mysqld start
+sudo systemctl start mysql.service
 
-export MYSQL_USER=<your username>
-export MYSQL_PASSWORD=<your password>
 ```
 Add your username and password to the src/config.json:
 ```
