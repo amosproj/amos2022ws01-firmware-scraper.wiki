@@ -16,12 +16,12 @@ ZyxelScraper | Completed | | Scrape, Download 320  |
 AVMScraper | Completed | | Scrape, Download 300  |
 EngeniusScraper | Completed | | Scrape 180  |
 DlinkScraper | Completed | | Scrape, Download |
-NetgearScraper | Completed | | Scrape, Download |
-GigasetScraper | Completed |  | Scrape, Download 21 |
+NetgearScraper | Completed | | Scrape, Download  353 |
+GigasetScraper | Completed |  | Scrape, Download 21 | 710 MB
 BelkinScraper | Completed |  | Scrape 100  |
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
 TPLinkScraper | Completed | | Scrape, Download 480  |
 SwisscomScraper | Completed | | Scrape, Download 10  |
-dd-wrtScraper | Completed | |   |
+dd-wrtScraper | Completed |  | Scrape, Download 262   |
 UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
 FoscamScraper | Completed | | Scrape, Download 300  |
