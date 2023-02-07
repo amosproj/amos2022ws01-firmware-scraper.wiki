@@ -2,8 +2,6 @@ This page presents two easy ways to build the application.
 
 ## Installation process (1) git clone
 
-The preferred way to run the application is to use Docker Compose. This option lets you quickly and seamlessly start the application using a single command.
-
 ```shell
 git clone https://github.com/amosproj/amos2022ws01-firmware-scraper
 # or download and unpack .zip amos2022ws01-firmware-scraper-main
@@ -25,6 +23,8 @@ Add your username and password to the src/config.json:
     "user": USERNAME,
     "password": PASSWORD
   },
+
+The install.sh for Ubuntu checks if there is a python, mysql installation on your computer and install is if necessary.
 
 Start the scraper via:
 
