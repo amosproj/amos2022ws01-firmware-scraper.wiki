@@ -12,12 +12,12 @@ In the `src` folder you will find the configuration file `config.json`. This fil
 
 ```
 "database": {
-  "user": "user", # (string)
-  "password": "password" # (string)
+  "user": "user", 
+  "password": "password" 
 },
-"download_dir": "./downloads" # (string)
-"max_products": 5 # (int)
-"log_level": "DEBUG" # (string)
+"download_dir": "./downloads" 
+"max_products": 5 
+"log_level": "DEBUG" 
 ```
 
 Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file.
@@ -38,13 +38,13 @@ These are the parameters of a single vendor:
 ```
 "vendors": [
   {
-      "name": "ABB", # name of vendor
-      "class_name": "ABBScraper", # name of scraper class
-      "active": true, # (boolean)
-      "interval": "0", # in days (int)
-      "last_update": "2023-02-01", # last run (string: yyyy-mm-dd)
-      "next_update": "2023-02-01", # next run (string: yyyy-mm-dd)
-      "max_products": 10 # use null to inherit default (int)
+      "name": "ABB", 
+      "class_name": "ABBScraper", 
+      "active": true, 
+      "interval": "0", 
+      "last_update": "2023-02-01",    # (yyyy-mm-dd)
+      "next_update": "2023-02-01",    # (yyyy-mm-dd)
+      "max_products": 10    # use null to inherit default 
   }, 
   #...
 ```
