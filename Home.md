@@ -10,7 +10,7 @@ RockwellScraper | Completed | | Scrape | no DB 3
 CiscoScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/10)| |
 LinksysScraper | Completed | | Scrape 228 | no DB 
 QnapScraper | Completed | | Scrape, Download 989  | 200 GB
-TrendnetScraper | Completed | | Scrape, Download %  |
+TrendnetScraper | Completed | |  |
 SynologyScraper | Completed | | Scrape, Download 367  | 120 GB
 ZyxelScraper | Completed | | Scrape, Download 320  |
 AVMScraper | Completed | | Scrape, Download 293  | 7.8 GB
