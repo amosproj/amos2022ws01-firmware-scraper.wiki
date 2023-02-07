@@ -2,7 +2,7 @@ Welcome to the user's documentation of AMOS firmware scraper. This page is meant
 
 For learning how to build the application, please refer to the [build documentation](https://github.com/amosproj/amos2022ws01-firmware-scraper/wiki/Build-Application).
 
-# Configure the Application
+# Configure the application
 
 In the `src` folder you will find the configuration file `config.json`. This file is meant to define user input data.
 
@@ -20,7 +20,7 @@ In the `src` folder you will find the configuration file `config.json`. This fil
 "log_level": "DEBUG"
 ```
 
-Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file
+Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file.
 
 `max_products` limits the number of firmware products each vendor will scrape until aborting the scraping operation. This is meant for testing purposes as scraping all firmware of a vendor can be very time consuming.
 
@@ -32,10 +32,12 @@ Instead of providing your MySQL credentials in the configuration file, you may a
 
 ## Vendor-specific parameters
 
-This config json als contains and a list of vendors.
-Example:
+The configuration file also contains a list of all vendors that are shall be scheduled for scraping. Per default, `config.json` lists all vendors currently supported.
+
+These are the parameters of a single vendor:
 ```
-{
+"vendors": [
+  {
       "name": "ABB", # name of vendor
       "class_name": "ABBScraper", # name of scraper class
       "active": true, # scrape or not scrape
@@ -43,7 +45,8 @@ Example:
       "last_update": "2023-02-01", # last run as yyyy-mm-dd
       "next_update": "2023-02-01", # next run as yyyy-mm-dd
       "max_products": null # limit products to scrape as int
-}
+  }, 
+  #...
 ```
 # Run the application
 
