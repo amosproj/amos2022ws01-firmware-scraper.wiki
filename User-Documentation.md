@@ -22,7 +22,9 @@ In the `src` folder you will find the configuration file `config.json`. This fil
 
 Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file
 
-choose log_level between
+`max_products` limits the number of firmware products each vendor will scrape until aborting the scraping operation. This is meant for testing purposes as scraping all firmware of a vendor can be very time consuming.
+
+`log_level` defines the logging level used for console output. You may choose between these values:
 
 ```
 ["DEBUG", "INFO", "IMPORTANT", "WARNING", "ERROR", "CRITICAL"]
@@ -34,8 +36,8 @@ This config json als contains and a list of vendors.
 Example:
 ```
 {
-      "name": "ABB", # name of Vendor
-      "class_name": "ABBScraper", # name of Scraper Class
+      "name": "ABB", # name of vendor
+      "class_name": "ABBScraper", # name of scraper class
       "active": true, # scrape or not scrape
       "interval": "0", #  days as int
       "last_update": "2023-02-01", # last run as yyyy-mm-dd
