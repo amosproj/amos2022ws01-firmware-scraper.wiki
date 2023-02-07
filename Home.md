@@ -3,7 +3,7 @@
 
 Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artifacts | Size in GB 
 -----|--------|----- | ----- | -----
-SchneiderElectricScraper | Completed | | Scrape, Download 1413 |
+SchneiderElectricScraper | Completed | | Scrape, Download 1413 | approx. 1.83 GB
 ABBScraper | Completed | | Scrape, Download 300 | 9.8 GB no DB 
 HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) |  |
 RockwellScraper | Completed | | Scrape | no DB 3
@@ -20,8 +20,8 @@ NetgearScraper | Completed | | Scrape, Download  353 |
 GigasetScraper | Completed |  | Scrape, Download 21 | 710 MB
 BelkinScraper | Completed |  | Scrape, Download 100  | 414 MB (does not work on ubuntu)
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
-TPLinkScraper | Completed | | Scrape, Download 487  | 
+TPLinkScraper | Completed | | Scrape, Download 487  | approx. 1.05 GB
 SwisscomScraper | Completed | | Scrape, Download 10  | 470 MB
-dd-wrtScraper | Completed |  | Scrape, Download 262   |
+dd-wrtScraper | Completed |  | Scrape, Download 262   | approx. 350 MB
 UbiquitiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
 FoscamScraper | Completed | | Scrape, Download 300  | 2.2 GB
