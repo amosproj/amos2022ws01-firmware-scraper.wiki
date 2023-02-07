@@ -44,25 +44,39 @@ These are the parameters of a single vendor:
       "interval": "0", 
       "last_update": "2023-02-01",    # (yyyy-mm-dd)
       "next_update": "2023-02-01",    # (yyyy-mm-dd)
-      "max_products": 10    # use null to inherit default 
+      "max_products": 10              # use null to inherit default 
   }, 
   #...
 ```
-As a user, the parameters `active`, `interval` and `max_products` are of special interest. `active` provides a switch for deactivating vendors without removing their parameters from `config.json`. `interval` defines when a vendor 
+As a user, the parameters `active`, `interval` and `max_products` are of special interest. `active` provides a switch for deactivating vendors without removing their parameters from `config.json`. `interval` defines in how many days a vendor will be rescheduled for scraping after a successful run. When set, `max_products` overwrites the default defined by the general parameter.
+
+`name` and `class_name` are predefined and should normally not be changed. `last_update` and `next_update` are automatically updated by the application.
 
 
 # Run the application
 
-You can run the Application on Docker with 
-```
-docker-compose up --build
-```
+## Locally 
 
 You can run the Application locally with Python with 
 ```python -m src.core```
 
-The Application will initialize the Database, load the Configuration config.json and start the scraping.
-(Screenshot)
+
+
+You can run the Application within Docker containers with 
+```
+docker-compose up --build
+```
+
+The Application will initialize the database, load the configuration file `config.json` and start the scraping.
+
+```
+2023-02-07 21:46:11,299 -  core.py:228 -      INFO - Scheduled scrapers: ['ABBScraper', 'AVMScraper', 'BelkinScraper', 'DLinkScraper', 'DDWRTScraper', 'EngeniusScraper', 'FoscamScraper', 'GigasetScraper', 'LinksysScraper', 'NetgearScraper', 'QnapScraper', 'RockwellScraper', 'SchneiderElectricScraper', 'SwisscomScraper', 'SynologyScraper', 'TPLinkScraper', 'TrendnetScraper', 'ZyxelScraper']
+2023-02-07 21:46:11,337 -  core.py: 44 -      INFO - Initialized core and DB.
+2023-02-07 21:46:11,337 -  core.py:235 - IMPORTANT - Next: ABBScraper
+2023-02-07 21:46:13,631 -   ABB.py:201 - IMPORTANT - Started scraping
+2023-02-07 21:46:16,300 -   ABB.py:205 - IMPORTANT - Successfully accessed firmware URL https://library.abb.com/r?dkg=dkg_software&q=firmware
+
+```
 
 You can see the incoming scraped in the logs
 (Scnreenso)
