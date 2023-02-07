@@ -13,7 +13,7 @@ QnapScraper | Completed | | Scrape, Download 989  |
 TrendnetScraper | Completed | | Scrape, Download %  |
 SynologyScraper | Completed | | Scrape, Download 367  |
 ZyxelScraper | Completed | | Scrape, Download 320  |
-AVMScraper | Completed | | Scrape, Download 293  | 10 GB
+AVMScraper | Completed | | Scrape, Download 293  | 7.8 GB
 EngeniusScraper | Completed | | Scrape 180  |
 DlinkScraper | Completed | | Scrape, Download |
 NetgearScraper | Completed | | Scrape, Download  353 |
