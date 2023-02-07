@@ -16,20 +16,23 @@ sudo launchctl load -F /Library/LaunchDaemons/com.oracle.oss.mysql.mysqld.plist
 
 export MYSQL_USER=<your username>
 export MYSQL_PASSWORD=<your password>
-
+```
 Add your username and password to the src/config.json:
+```
 {
   "database": {
     "user": USERNAME,
     "password": PASSWORD
   },
+```
 
 The install.sh for Ubuntu checks if there is a python, mysql installation on your computer and install is if necessary.
-
 Start the scraper via:
-
+```
 python -m src.core
 ```
+
+
 
 ## Alternative Installation Process (2) Docker 
 ```shell
