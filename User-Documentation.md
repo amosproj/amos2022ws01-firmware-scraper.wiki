@@ -29,6 +29,8 @@ After finished scraping, the Download function of Core.py iterates over all Vend
 Download Path can be set in the ```src/config.json```file. 
 Otherwise it defaults to ```./downloads``` in the root directory
 
+Downloading every Vendors requires sufficient storage (over 200 GB free storage recommended).
+
 # With great power comes great responsibilty
 Since this open-source projects relies heavily on the Vendor's mood, please do not re-run Core.py in a relentless manner. 
 
