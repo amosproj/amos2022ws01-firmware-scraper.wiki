@@ -9,7 +9,7 @@ Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded
 SchneiderElectricScraper | Completed | | Scrape, Download 1413 | approx. 8.94 GB
 ABBScraper | Completed | | Scrape, Download 300 | 9.8 GB no DB 
 HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) |  |
-RockwellScraper | Completed | | Scrape | no DB 3
+RockwellScraper | Completed | | Scrape 2768| no DB 3
 CiscoScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/10)| |
 LinksysScraper | Completed | | Scrape 228 | no DB 
 QnapScraper | Completed | | Scrape, Download 989  | 200 GB
