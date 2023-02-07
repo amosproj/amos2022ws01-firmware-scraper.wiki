@@ -5,9 +5,9 @@ Vendorname | Status | Link to GitHub Issue | Functionality | Size in GB
 -----|--------|----- | ----- | -----
 SchneiderElectricScraper | Completed | | Scrape, Download 320 Firmwares |
 ABBScraper | Completed | | Scrape, Download 300  |
-HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) | Scrape, Download |
+HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) |  |
 RockwellScraper | Completed | | Scrape |
-CiscoScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/10)| Scrape, Download |
+CiscoScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/10)| |
 LinksysScraper | Completed | | Scrape |
 QnapScraper | Completed | | Scrape, Download 989  |
 TrendnetScraper | Completed | | Scrape, Download %  |
@@ -19,9 +19,9 @@ DlinkScraper | Completed | | Scrape, Download |
 NetgearScraper | Completed | | Scrape, Download |
 GigasetScraper | Completed |  | Scrape, Download 21 |
 BelkinScraper | Completed |  | Scrape 100  |
-AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) | Scrape, Download |
+AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
 TPLinkScraper | Completed | | Scrape, Download 480  |
 SwisscomScraper | Completed | | Scrape, Download 10  |
-dd-wrtScraper | Completed | | %  |
-UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) | Scrape, Download |
+dd-wrtScraper | Completed | |   |
+UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
 FoscamScraper | Completed | | Scrape, Download 300  |
