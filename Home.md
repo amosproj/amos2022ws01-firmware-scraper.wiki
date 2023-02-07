@@ -23,5 +23,5 @@ AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware
 TPLinkScraper | Completed | | Scrape, Download 487  | 
 SwisscomScraper | Completed | | Scrape, Download 10  | 470 MB
 dd-wrtScraper | Completed |  | Scrape, Download 262   |
-UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
+UbiquitiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
 FoscamScraper | Completed | | Scrape, Download 300  | 2.2 GB
