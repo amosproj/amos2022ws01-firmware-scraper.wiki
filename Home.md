@@ -1,9 +1,9 @@
 <!--- ![Logo of the project](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/logos/team-logo-black-1000.png#gh-light-mode-only) --->
 ![Logo of the project](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/logos/team-logo-white-1000.png#gh-dark-mode-only)
 
-Vendorname | Status | Link to GitHub Issue | Functionality | Size in GB 
+Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artifacts | Size in GB 
 -----|--------|----- | ----- | -----
-SchneiderElectricScraper | Completed | | Scrape, Download 320 Firmwares |
+SchneiderElectricScraper | Completed | | Scrape, Download 320  |
 ABBScraper | Completed | | Scrape, Download 300  |
 HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) |  |
 RockwellScraper | Completed | | Scrape |
@@ -13,7 +13,7 @@ QnapScraper | Completed | | Scrape, Download 989  |
 TrendnetScraper | Completed | | Scrape, Download %  |
 SynologyScraper | Completed | | Scrape, Download 367  |
 ZyxelScraper | Completed | | Scrape, Download 320  |
-AVMScraper | Completed | | Scrape, Download 300  |
+AVMScraper | Completed | | Scrape, Download 293  | 10 GB
 EngeniusScraper | Completed | | Scrape 180  |
 DlinkScraper | Completed | | Scrape, Download |
 NetgearScraper | Completed | | Scrape, Download  353 |
@@ -21,7 +21,7 @@ GigasetScraper | Completed |  | Scrape, Download 21 | 710 MB
 BelkinScraper | Completed |  | Scrape 100  |
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
 TPLinkScraper | Completed | | Scrape, Download 480  |
-SwisscomScraper | Completed | | Scrape, Download 10  |
+SwisscomScraper | Completed | | Scrape, Download 10  | 
 dd-wrtScraper | Completed |  | Scrape, Download 262   |
 UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
-FoscamScraper | Completed | | Scrape, Download 300  |
+FoscamScraper | Completed | | Scrape, Download 300  | 2.2 GB
