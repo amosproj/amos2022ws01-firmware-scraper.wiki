@@ -1,6 +1,9 @@
 <!--- ![Logo of the project](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/logos/team-logo-black-1000.png#gh-light-mode-only) --->
 ![Logo of the project](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/logos/team-logo-white-1000.png#gh-dark-mode-only)
 
+
+# Current state of the vendors
+
 Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artifacts | Size in GB 
 -----|--------|----- | ----- | -----
 SchneiderElectricScraper | Completed | | Scrape, Download 1413 | approx. 8.94 GB
