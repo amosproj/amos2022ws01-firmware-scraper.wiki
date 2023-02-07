@@ -18,6 +18,11 @@ and first results in the mysql database
 after scraping, which takes differenz amount of time per vendor, you can see downloading files
 (screenshot)
 
+# Re-Running the Application
+By re-running the Application, all Vendors on the schedule will be executed and start scraping sequentially.
+Only *new* products will be stored in the database and downloaded.
+
+
 # Known Issues
 - Vendors can block your IP
 - Vendors can block this Script
