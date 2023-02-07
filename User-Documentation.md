@@ -45,6 +45,7 @@ docker-compose up --build
 **Requirements**: docker should be installed on your machine.
 
 # Configure the Application
+
 # Application configuration in config.json
 
 In the src/ folder you will find our configuration file: config.json
