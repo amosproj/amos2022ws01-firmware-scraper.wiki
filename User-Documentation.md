@@ -77,9 +77,9 @@ After scraping, which takes a different amount of time per vendor, the download 
 ## Check results
 Results are written into the table `products` of the MySQL database `firmware`.
 
-For example
+For example, try
 ```
-mysql> select count(*), manufacturer  from products group by manufacturer;
+mysql> SELECT count(*), manufacturer FROM products GROUP BY manufacturer;
 │+----------+--------------+
 │| count(*) | manufacturer |
 │+----------+--------------+
