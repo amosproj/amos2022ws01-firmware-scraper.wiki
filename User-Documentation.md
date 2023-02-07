@@ -4,20 +4,31 @@ For learning how to build the application, please refer to the [build documentat
 
 # Configure the Application
 
-# Application configuration in config.json
+In the `src` folder you will find the configuration file `config.json`. This file is meant to define user input data.
 
-In the src/ folder you will find our configuration file: config.json
+## General parameters
+
+`config.json` supports the following general parameters:
 
 ```
+"database": {
+  "user": "user",
+  "password": "password"
+},
 "download_dir": "./downloads"
 "max_products": 5
 "log_level": "DEBUG"
 ```
+
+Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file
+
 choose log_level between
 
 ```
 ["DEBUG", "INFO", "IMPORTANT", "WARNING", "ERROR", "CRITICAL"]
 ```
+
+## Vendor-specific parameters
 
 This config json als contains and a list of vendors.
 Example:
