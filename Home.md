@@ -18,7 +18,7 @@ EngeniusScraper | Completed | | Scrape 180  |
 DlinkScraper | Completed | | Scrape, Download |
 NetgearScraper | Completed | | Scrape, Download  353 |
 GigasetScraper | Completed |  | Scrape, Download 21 | 710 MB
-BelkinScraper | Completed |  | Scrape 100  |
+BelkinScraper | Completed |  | Scrape 100  | 414 MB (does not work on ubuntu)
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
 TPLinkScraper | Completed | | Scrape, Download 487  | 
 SwisscomScraper | Completed | | Scrape, Download 10  | 470 MB
