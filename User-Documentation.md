@@ -1,4 +1,4 @@
-Welcome to the user's documentation of AMOS firmware scraper. This page is meant to teach you how to use the scraper.
+Welcome to the user documentation of AMOS firmware scraper. This page is meant to teach you how to use the application.
 
 For learning how to build the application, please refer to the [build documentation](https://github.com/amosproj/amos2022ws01-firmware-scraper/wiki/Build-Application).
 
@@ -15,7 +15,7 @@ In the `src` folder you will find the configuration file `config.json`. This fil
   "user": "user", 
   "password": "password" 
 },
-"download_dir": "./downloads" 
+"download_dir": "./download_dir" 
 "max_products": 5 
 "log_level": "DEBUG" 
 ```
