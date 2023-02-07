@@ -70,12 +70,10 @@ docker-compose up --build
 
 The application will initialize the database, load general parameters and the vendors to be scheduled from the configuration file `config.json` and start the scraping. You can see the incoming scraped firmware in the logs.
 <img width="1443" alt="image" src="https://user-images.githubusercontent.com/57219730/217381669-79c146d6-3e67-4ad4-9562-f05bb393b6bb.png">
-
 Depending on the amount of firmware provided by the vendors and the performance of their corresponding websites, this can take many hours. 
 
 After scraping, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```. 
 <img width="1504" alt="image" src="https://user-images.githubusercontent.com/57219730/217381825-c947f646-312e-4447-8664-4c02f59a0b5d.png">
-
 Downloading firmware from all vendors requires sufficient storage (over 200 GB free storage recommended).
 
 ## Check results
