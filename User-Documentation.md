@@ -22,6 +22,8 @@ In the `src` folder you will find the configuration file `config.json`. This fil
 
 Instead of providing your MySQL credentials in the configuration file, you may alternatively use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`. These environment variables take precedence over the values defined in the configuration file.
 
+If `download_dir` is not set, firmware images will be downloaded into `./downloads` of the project's root.
+
 `max_products` limits the number of firmware products each vendor will scrape until aborting the scraping operation. This is meant for testing purposes as scraping all firmware of a vendor can be very time consuming.
 
 `log_level` defines the logging level used for console output. You may choose between these values:
@@ -58,46 +60,26 @@ As a user, the parameters `active`, `interval` and `max_products` are of special
 ## Natively 
 
 You can run the application natively by navigating into the root directory of the project and running
-```python -m src.core```
+```
+python -m src.core
+```
 
 ## Docker
 
-You can run the Application within Docker containers by navigating into the root directory of the project and running 
+You can run the application with Docker by navigating into the root directory of the project and running 
 ```
 docker-compose up --build
 ```
 
-The application will initialize the database, load the configuration file `config.json` and start the scraping. You can see the incoming scraped firmware in the logs.
+The application will initialize the database, load general parameters and the vendors to be scheduled from the configuration file `config.json` and start the scraping. You can see the incoming scraped firmware in the logs.
 <img width="1772" alt="image" src="https://user-images.githubusercontent.com/57219730/217376876-c2c1d4d1-2e45-4e15-8a5c-fac2f9e73822.png">
+Depending on the amount of firmware provided by the vendors and the performance of their corresponding websites, this can take several minutes to several hours. 
 
+After scraping, which takes a different amount of time per vendor, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```.
 
-After scraping, which takes a different amount of time per vendor, you can see how firmware images are being downloaded.
+## Check results
+Results are written into the table `products` of the MySQL database `firmware`.
 
-## Re-running the application
-By re-running the application, all vendors on the schedule will be executed and start scraping sequentially.
-Only *new* products will be stored in the database and downloaded.
-
-
-# Known Issues
-- Vendors can block your IP
-- Vendors can block this Script
-- Vendors Website not available, not performant enough
-- Vendors Website 
-
-# Run the Application
-…
-> python -m src.core
-
-Core will create DB firmware and table products (if not exist).
-Core connects to the DB and starts the scraping session with given Vendors from ```config.json```.
-You will see ongoing logging for your selected Vendors.
-First, Core scrapes from products on the Vendors websites. Depending on the size of the Vendors and the performance of their corresponding websites, this can take several minutes to several hours.
-Then, Core compares scraped products to given products in the Database. 
-Lasty, new products will be downloaded by Core into given download directory in ```config.json```.
-
-# Check results
-Results are written in the MySQL Database "firmware".
-The table "products" has you scraped data stored.
 For example
 ```
 mysql> select count(*), manufacturer  from products group by manufacturer;
@@ -109,15 +91,14 @@ mysql> select count(*), manufacturer  from products group by manufacturer;
 
 ```
 
-# Downloaded firmware
-After finished scraping, the Download function of Core.py iterates over all Vendors of this run and downloads firmwares based on the scraped download link.
+## Re-running the application
+By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards.
 
-Download Path can be set in the ```src/config.json```file. 
-Otherwise it defaults to ```./downloads``` in the root directory
-
-# Re-Running the Application
-
-By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded after.
+# Known Issues
+- Vendors can block your IP
+- Vendors can block this Script
+- Vendors Website not available, not performant enough
+- Vendors Website 
 
 # With great power comes great responsibilty
 Since this open-source projects relies heavily on the Vendor's mood, please do not re-run Core in a relentless manner. 
