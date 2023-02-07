@@ -55,40 +55,26 @@ As a user, the parameters `active`, `interval` and `max_products` are of special
 
 # Run the application
 
-## Locally 
+## Natively 
 
-You can run the Application locally with Python with 
+You can run the application natively by navigating into the root directory of the project and running
 ```python -m src.core```
 
+## Docker
 
-
-You can run the Application within Docker containers with 
+You can run the Application within Docker containers by navigating into the root directory of the project and running 
 ```
 docker-compose up --build
 ```
 
-The Application will initialize the database, load the configuration file `config.json` and start the scraping.
+The application will initialize the database, load the configuration file `config.json` and start the scraping. You can see the incoming scraped firmware in the logs.
+<img width="1772" alt="image" src="https://user-images.githubusercontent.com/57219730/217376876-c2c1d4d1-2e45-4e15-8a5c-fac2f9e73822.png">
 
-```
-2023-02-07 21:46:11,299 -  core.py:228 -      INFO - Scheduled scrapers: ['ABBScraper', 'AVMScraper', 'BelkinScraper', 'DLinkScraper', 'DDWRTScraper', 'EngeniusScraper', 'FoscamScraper', 'GigasetScraper', 'LinksysScraper', 'NetgearScraper', 'QnapScraper', 'RockwellScraper', 'SchneiderElectricScraper', 'SwisscomScraper', 'SynologyScraper', 'TPLinkScraper', 'TrendnetScraper', 'ZyxelScraper']
-2023-02-07 21:46:11,337 -  core.py: 44 -      INFO - Initialized core and DB.
-2023-02-07 21:46:11,337 -  core.py:235 - IMPORTANT - Next: ABBScraper
-2023-02-07 21:46:13,631 -   ABB.py:201 - IMPORTANT - Started scraping
-2023-02-07 21:46:16,300 -   ABB.py:205 - IMPORTANT - Successfully accessed firmware URL https://library.abb.com/r?dkg=dkg_software&q=firmware
 
-```
+After scraping, which takes a different amount of time per vendor, you can see how firmware images are being downloaded.
 
-You can see the incoming scraped in the logs
-(Scnreenso)
-
-and first results in the mysql database 
-(screenshot)
-
-after scraping, which takes differenz amount of time per vendor, you can see downloading files
-(screenshot)
-
-# Re-Running the Application
-By re-running the Application, all Vendors on the schedule will be executed and start scraping sequentially.
+## Re-running the application
+By re-running the application, all vendors on the schedule will be executed and start scraping sequentially.
 Only *new* products will be stored in the database and downloaded.
 
 
@@ -99,7 +85,7 @@ Only *new* products will be stored in the database and downloaded.
 - Vendors Website 
 
 # Run the Application
-Move into the root directory of the folder and run …
+…
 > python -m src.core
 
 Core will create DB firmware and table products (if not exist).
