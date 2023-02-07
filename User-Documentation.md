@@ -95,10 +95,9 @@ mysql> select count(*), manufacturer  from products group by manufacturer;
 By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards.
 
 # Known Issues
-- Vendors can block your IP
-- Vendors can block this Script
-- Vendors Website not available, not performant enough
-- Vendors Website 
+- Vendor's website is not available or not performant enough, leading to timeouts (scraping can be rescheduled)
+- Vendor's website may change over time, causing the specific vendor module to be outdated
+- Vendors can identify the scraping attempt and block your IP 
 
 # With great power comes great responsibilty
 Since this open-source projects relies heavily on the Vendor's mood, please do not re-run Core in a relentless manner. 
