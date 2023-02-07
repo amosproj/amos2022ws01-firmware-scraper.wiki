@@ -1,5 +1,4 @@
 # Backend
-![](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/Documentation/dev/AMOS_FLOW.jpg)
 
 ## Core.py
 This is the main class of this application. 
@@ -41,3 +40,6 @@ Since some firmware files are several hundred megabytes, we recommend to have su
 
 # Frontend
 CLI
+
+# Backend Workflow
+![Backend](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/dev/AMOS_FLOW.jpg)
