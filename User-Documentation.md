@@ -88,10 +88,10 @@ mysql> SELECT count(*), manufacturer FROM products GROUP BY manufacturer;
 ```
 
 ## Re-running the application
-By re-running the Application, all vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards. Since this open-source projects relies heavily on the vendors' mood, please do not re-run it in a relentless manner. 
+By re-running the application, all vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards. Since this open-source projects relies heavily on the vendors' mood, please do not re-run it in a relentless manner. 
 
 
-# Known Issues
+# Known issues
 - Vendor's website is not available or not performant enough, leading to timeouts (scraping can be rescheduled)
 - Vendor's website may change over time, causing the specific vendor module to be outdated
 - Vendors can identify the scraping attempt and block your IP or apply other technical measures to prevent scraping 
