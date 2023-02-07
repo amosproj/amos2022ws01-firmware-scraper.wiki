@@ -34,7 +34,7 @@ If `download_dir` is not set, firmware images will be downloaded into `./downloa
 
 ## Vendor-specific parameters
 
-The configuration file also contains a list of all vendors that are shall be scheduled for scraping. Per default, `config.json` lists all vendors currently supported.
+The configuration file also contains a list of all vendors that are supposed be scheduled for scraping. Per default, `config.json` lists all vendors currently supported.
 
 These are the parameters of a single vendor:
 ```
@@ -50,7 +50,7 @@ These are the parameters of a single vendor:
   }, 
   #...
 ```
-As a user, the parameters `active`, `interval` and `max_products` are of special interest. `active` provides a switch for deactivating vendors without removing their parameters from `config.json`. `interval` defines in how many days a vendor will be rescheduled for scraping after a successful run. When set, `max_products` overwrites the default defined by the general parameter.
+For users, the parameters `active`, `interval` and `max_products` are of special interest. `active` provides a switch for deactivating vendors without removing their parameters from `config.json`. `interval` defines in how many days a vendor will be rescheduled for scraping after a successful run. When set, `max_products` overwrites the default defined by the general parameter.
 
 `name` and `class_name` are predefined and should normally not be changed. `last_update` and `next_update` are automatically updated by the application.
 
@@ -70,9 +70,9 @@ docker-compose up --build
 
 The application will initialize the database, load general parameters and the vendors to be scheduled from the configuration file `config.json` and start the scraping. You can see the incoming scraped firmware in the logs.
 <img width="1772" alt="image" src="https://user-images.githubusercontent.com/57219730/217376876-c2c1d4d1-2e45-4e15-8a5c-fac2f9e73822.png">
-Depending on the amount of firmware provided by the vendors and the performance of their corresponding websites, this can take several minutes to several hours. 
+Depending on the amount of firmware provided by the vendors and the performance of their corresponding websites, this can take many hours. 
 
-After scraping, which takes a different amount of time per vendor, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```. Downloading all vendors requires sufficient storage (over 200 GB free storage recommended).
+After scraping, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```. Downloading firmware from all vendors requires sufficient storage (over 200 GB free storage recommended).
 
 ## Check results
 Results are written into the table `products` of the MySQL database `firmware`.
@@ -88,7 +88,7 @@ mysql> SELECT count(*), manufacturer FROM products GROUP BY manufacturer;
 ```
 
 ## Re-running the application
-By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards. Since this open-source projects relies heavily on the vendors' mood, please do not re-run it in a relentless manner. 
+By re-running the Application, all vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards. Since this open-source projects relies heavily on the vendors' mood, please do not re-run it in a relentless manner. 
 
 
 # Known Issues
