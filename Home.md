@@ -4,14 +4,14 @@
 Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artifacts | Size in GB 
 -----|--------|----- | ----- | -----
 SchneiderElectricScraper | Completed | | Scrape, Download 1413 |
-ABBScraper | Completed | | Scrape, Download 300 | 9.8 GB
+ABBScraper | Completed | | Scrape, Download 300 | 9.8 GB no DB 
 HoneywellScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/66) |  |
-RockwellScraper | Completed | | Scrape |
+RockwellScraper | Completed | | Scrape | no DB 3
 CiscoScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/10)| |
-LinksysScraper | Completed | | Scrape |
+LinksysScraper | Completed | | Scrape 228 | no DB 
 QnapScraper | Completed | | Scrape, Download 989  | 200 GB
 TrendnetScraper | Completed | | Scrape, Download %  |
-SynologyScraper | Completed | | Scrape, Download 367  |
+SynologyScraper | Completed | | Scrape, Download 367  | 120 GB
 ZyxelScraper | Completed | | Scrape, Download 320  |
 AVMScraper | Completed | | Scrape, Download 293  | 7.8 GB
 EngeniusScraper | Completed | | Scrape 180  |
@@ -20,7 +20,7 @@ NetgearScraper | Completed | | Scrape, Download  353 |
 GigasetScraper | Completed |  | Scrape, Download 21 | 710 MB
 BelkinScraper | Completed |  | Scrape 100  |
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
-TPLinkScraper | Completed | | Scrape, Download 480  |
+TPLinkScraper | Completed | | Scrape, Download 487  | 
 SwisscomScraper | Completed | | Scrape, Download 10  | 470 MB
 dd-wrtScraper | Completed |  | Scrape, Download 262   |
 UbiqutiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
