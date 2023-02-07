@@ -88,7 +88,6 @@ mysql> select count(*), manufacturer  from products group by manufacturer;
 │+----------+--------------+
 │|      301 | foscam       |
 │+----------+--------------+
-
 ```
 
 ## Re-running the application
