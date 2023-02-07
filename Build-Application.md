@@ -2,6 +2,8 @@ This page presents two easy ways to build the application.
 
 ## Installation process (1) git clone
 
+The install.sh for Ubuntu checks if there is a python, mysql installation on your computer and installs it if necessary.
+
 ```shell
 git clone https://github.com/amosproj/amos2022ws01-firmware-scraper
 # or download and unpack .zip amos2022ws01-firmware-scraper-main
