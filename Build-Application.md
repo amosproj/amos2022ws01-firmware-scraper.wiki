@@ -25,7 +25,7 @@ Add your username and password to the `src/config.json`:
 Alternatively, use the environment variables `MYSQL_USER` and `MYSQL_PASSWORD`.
 
 
-The install.sh for Ubuntu checks if there is a python, mysql installation on your computer and install is if necessary.
+The `install.sh` for Ubuntu checks if there is a python, mysql installation on your computer and install is if necessary.
 Start the scraper via:
 ```
 python -m src.core
