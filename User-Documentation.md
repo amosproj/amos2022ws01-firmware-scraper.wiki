@@ -57,18 +57,13 @@ As a user, the parameters `active`, `interval` and `max_products` are of special
 
 # Run the application
 
-The application can either be started natively or within Docker containers.
-
-## Natively 
-
 You can run the application natively by navigating into the root directory of the project and running
 ```
 python -m src.core
 ```
 
-## Docker
 
-You can run the application with Docker by navigating into the root directory of the project and running 
+Alternatively, you can run the application with Docker by navigating into the root directory of the project and running 
 ```
 docker-compose up --build
 ```
