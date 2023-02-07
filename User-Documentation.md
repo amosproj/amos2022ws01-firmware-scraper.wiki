@@ -72,7 +72,7 @@ The application will initialize the database, load general parameters and the ve
 <img width="1772" alt="image" src="https://user-images.githubusercontent.com/57219730/217376876-c2c1d4d1-2e45-4e15-8a5c-fac2f9e73822.png">
 Depending on the amount of firmware provided by the vendors and the performance of their corresponding websites, this can take several minutes to several hours. 
 
-After scraping, which takes a different amount of time per vendor, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```.
+After scraping, which takes a different amount of time per vendor, the download function will iterate over all vendors of this run and, based on the scraped download link, download firmware images into the directory given in ```config.json```. Downloading all vendors requires sufficient storage (over 200 GB free storage recommended).
 
 ## Check results
 Results are written into the table `products` of the MySQL database `firmware`.
@@ -88,17 +88,10 @@ mysql> select count(*), manufacturer  from products group by manufacturer;
 ```
 
 ## Re-running the application
-By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards.
+By re-running the Application, all Vendors corresponding to the schedule will be executed and start scraping sequentially. Only new products will be stored in the database and downloaded afterwards. Since this open-source projects relies heavily on the vendors' mood, please do not re-run it in a relentless manner. 
+
 
 # Known Issues
 - Vendor's website is not available or not performant enough, leading to timeouts (scraping can be rescheduled)
 - Vendor's website may change over time, causing the specific vendor module to be outdated
-- Vendors can identify the scraping attempt and block your IP 
-
-# With great power comes great responsibilty
-Since this open-source projects relies heavily on the Vendor's mood, please do not re-run Core in a relentless manner. 
-Downloading every Vendors requires sufficient storage (over 200 GB free storage recommended).
-
-Consequences can include:
-* Your IP can be blocked by the Vendor. 
-* The Vendor can adjust Website to not allow scraping, so that the project will be stuck in the past.
+- Vendors can identify the scraping attempt and block your IP or apply other technical measures to prevent scraping 
