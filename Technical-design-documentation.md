@@ -43,3 +43,15 @@ CLI
 
 # Backend Workflow
 ![Backend](https://github.com/amosproj/amos2022ws01-firmware-scraper/blob/main/documentation/dev/AMOS_FLOW.jpg)
+
+# How to add new Vendors
+
+You can contribute to this project by adding more Vendors.
+
+create a Vendors.py in src/Vendor
+
+touch init.py in that folder (create empty init.py file in same folder)
+
+add your Vendor in src/__init__.py accordingly 
+
+add your Vendor into the src/config.json file
