@@ -26,13 +26,3 @@ Example:
       "max_products": null # limit products to scrape as int
 }
 ```
-
-
-# How to add new Vendors
-create a Vendors.py in src/Vendor
-
-touch init.py in that folder (create empty init.py file in same folder)
-
-add your Vendor in src/__init__.py accordingly 
-
-add your Vendor into the src/config.json file
