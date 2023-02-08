@@ -25,6 +25,6 @@ BelkinScraper | Completed |  | Scrape, Download 100  | 414 MB (does not work on 
 AsusScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/85) |  |
 TPLinkScraper | Completed | | Scrape, Download 487  | approx. 20.94 GB
 SwisscomScraper | Completed | | Scrape, Download 10  | 470 MB
-dd-wrtScraper | Completed |  | Scrape, Download 262   | approx. 3.46 GB
+dd-wrtScraper | Completed |  | Scrape, Download 262 1146   | approx. 3.46 GB / 21GB
 UbiquitiScraper | On Hold | Issue (https://github.com/amosproj/amos2022ws01-firmware-scraper/issues/154) |  | 
 FoscamScraper | Completed | | Scrape, Download 300  | 2.2 GB
