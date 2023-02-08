@@ -97,3 +97,4 @@ By re-running the application, all vendors corresponding to the schedule will be
 - Vendor's website is not available or not performant enough, leading to timeouts (scraping can be rescheduled)
 - Vendor's website may change over time, causing the specific vendor module to be outdated
 - Vendors can identify the scraping attempt and block your IP or apply other technical measures to prevent scraping 
+- Depending on your region, scrape results may vary  
