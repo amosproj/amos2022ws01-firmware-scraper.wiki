@@ -15,7 +15,7 @@ LinksysScraper | Completed | | Scrape 228 | no DB
 QnapScraper | Completed | | Scrape, Download 989  | 200 GB
 TrendnetScraper | Completed | | Scrape 240 | %Changed Website%
 SynologyScraper | Completed | | Scrape, Download 367  | 120 GB
-ZyxelScraper | Completed | | Scrape, Download 320  |
+ZyxelScraper | Completed | | Scrape, Download 320  | 5.8 GB
 AVMScraper | Completed | | Scrape, Download 293  | 7.8 GB
 EngeniusScraper | Completed | | Scrape 180  |
 DlinkScraper | Completed | | Scrape, Download |
