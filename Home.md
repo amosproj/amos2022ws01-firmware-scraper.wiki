@@ -4,7 +4,7 @@
 
 # Current state of the vendors
 
-Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artifacts | Size in GB 
+Vendorname | Status | Link to GitHub Issue | Functionality, Amount of downloaded Artefacts | Size in GB 
 -----|--------|----- | ----- | -----
 SchneiderElectricScraper | Completed | | Scrape, Download 1413 | approx. 8.94 GB / 10 GB 
 ABBScraper | Completed | | Scrape, Download 300 | 9.8 GB no DB 
